@@ -1,0 +1,15 @@
+Welcome to the Trainings wiki!
+
+# SOCRadar CTI - Threat Intelligence Fundamentals training's list of bookmarks.
+
+_______________________________________________________________________
+## WEB LINKS
+###  Mastering Threat Intelligence Platforms - Start.Me page of Harun Seker
++ https://start.me/p/gGj8gn/mastering-threat-intelligence-platforms
+
+### SOCRadar Labs Free Tools
++ https://start.me/p/0NKyAl/socradar-free-tools
+
+_______________________________________________________________________
+## Training Pocket Guide (PDF Doc with links to key terms, etc...)
++ xyz
