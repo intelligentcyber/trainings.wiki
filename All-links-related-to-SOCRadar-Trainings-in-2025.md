@@ -4,8 +4,11 @@ Welcome to the Trainings wiki!
 
 _______________________________________________________________________
 ## WEB LINKS
-###  Mastering Threat Intelligence Platforms - Start.Me page of Harun Seker
+###  Mastering Threat Intelligence Platforms - Start.Me page of Harun Seker (bookmarks database)
 + https://start.me/p/gGj8gn/mastering-threat-intelligence-platforms
+
+###  OSINT Tools - Start.Me page of Harun Seker (bookmarks database)
++ https://start.me/p/0NKyAl/socradar-free-tools
 
 ### SOCRadar Labs Free Tools
 + https://start.me/p/0NKyAl/socradar-free-tools
