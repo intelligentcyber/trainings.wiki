@@ -24,6 +24,29 @@ _______________________________________________________________________
 + https://ipinfo.io/what-is-my-ip
 + https://web-check.xyz
 + https://map.malfrats.industries/
+
 _______________________________________________________________________
-## Training Pocket Guide (PDF Doc with links to key terms, etc...)
-+ xyz
+## DORA & NIS2: Twin Cyber Guardians 
+###  All links mentioned during the public webinar
+
+### The official DORA document
++ https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022R2554
+
+
+### ENISA - European Union Agency for CybersecuritY - The EU’s central cybersecurity agency.
++ https://www.enisa.europa.eu/
+
+#### ENISA DOC #1: Handbook for Cyber Stress Tests
++ https://www.enisa.europa.eu/publications/handbook-for-cyber-stress-tests
+
+#### ENISA DOC #2: ENISA Threat Landscape 2025
++ https://www.enisa.europa.eu/sites/default/files/2025-10/ENISA%20Threat%20Landscape%202025_0.pdf
+
+### ECB: European Central Bank
++ https://www.ecb.europa.eu/
+
+### EBA: European Banking Authority
++ https://www.eba.europa.eu/
+
+### ESMA: European Securities and Markets Authority
++ https://www.esma.europa.eu
