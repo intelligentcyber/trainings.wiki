@@ -3,11 +3,24 @@ Welcome to the Trainings wiki!
 # SOCRadar CTI - Threat Intelligence Fundamentals training's list of bookmarks.
 
 _______________________________________________________________________
+## SINGLE-LINK-FOR-ALL
+### This is where we have grouped multiple "bookmark-repositories" (pages of links), under 1 roof (if you'd like to memorize a single link, this is it)
++ https://bit.ly/socradar-webinar
+
+
 ## WEB LINKS
-###  Mastering Threat Intelligence Platforms - Start.Me page of Harun Seker (bookmarks database)
+## Start.Me pages (bookmarks database) of Harun Seker, my peer.
+
+###  Mastering Threat Intelligence Platforms
 + https://start.me/p/gGj8gn/mastering-threat-intelligence-platforms
 
-###  OSINT Tools - Start.Me page of Harun Seker (bookmarks database)
+###  Mastering GenAI Tools for SOC Platforms
++ https://start.me/p/n7P0Bq/mastering-gen-ai-for-soc-platform-apps
+
+### SOCRadar Prompt Vault
++https://start.me/p/gGke9Y/socradar-prompt-vault
+
+###  OSINT Tools
 + https://start.me/p/0NKyAl/socradar-free-tools
 
 ### SOCRadar Labs Free Tools
@@ -50,3 +63,37 @@ _______________________________________________________________________
 
 ### ESMA: European Securities and Markets Authority
 + https://www.esma.europa.eu
+
+### SOCRadar Free Tools
++ https://socradar.io/labs/
+
+### SOCRadar Free Dark Web (Leaked Credentials, etc...) Report
++ https://socradar.io/labs/dark-web-report/
+
+### SOCRadar Free External Attack Surface (Digital Footprint) & Threat Assessment Reports
++ https://socradar.io/labs/external-attack-surface/
++ https://socradar.io/labs/external-threat-assessment/
+
+### SOCRadar Free Threat Actor (and Ransomware) Intelligence
++ https://socradar.io/labs/threat-actor/
++ https://socradar.io/labs/campaigns/
+
+### SOCRadar XTI (eXtended Threat Intelligence) Free Trial
++ https://socradar.io/products/extended-threat-intelligence/
+
+### SOCRadar Free SOC Tools (IP Reputation, Phishing Radar, DoS Resilience, Email Analyzer...)
++ https://socradar.io/labs/soc-tools/
+
+### SOCRadar CVE Radar (trending vulnerabilities, attack vectors & exploits)
++ https://socradar.io/labs/app/cve-radar
+
+### SOCRadar IoC Radar (IP, hash, hostname, etc... lookup)
++ https://socradar.io/labs/app/ioc-radar
+
+### SOCRadar Free Reports
+#### Industry Threat Landscape Reports (e.g. Banking, Finance, Insurance, Healthcare, Telco, etc...)
++ https://socradar.io/labs/industry-threat-landscape/
+
+#### Country Threat Landscape Reports
++ https://socradar.io/labs/country-threat-landscape/
+
