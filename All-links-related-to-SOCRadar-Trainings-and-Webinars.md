@@ -7,7 +7,6 @@ _______________________________________________________________________
 ### This is where we have grouped multiple "bookmark-repositories" (pages of links), under 1 roof (if you'd like to memorize a single link, this is it)
 + https://bit.ly/socradar-webinar
 
-
 ## WEB LINKS
 ## Start.Me pages (bookmarks database) of Harun Seker, my peer.
 
