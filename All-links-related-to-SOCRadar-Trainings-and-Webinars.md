@@ -11,6 +11,10 @@ _______________________________________________________________________
 ## WEB LINKS
 ## Start.Me pages (bookmarks database) of Harun Seker, my peer.
 
+###  BrightTalk - 2026.07.09 - What MFA? They are already inside. A 451 Research × SOCRadar briefing on the forgotten credentials
++ https://t.me/JUBAsearch2/
+
+
 ###  Mastering Threat Intelligence Platforms
 + https://start.me/p/gGj8gn/mastering-threat-intelligence-platforms
 
